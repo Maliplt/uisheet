@@ -1,0 +1,18 @@
+keys,en,de,tr,ja
+GAME_TITLE,Night Harbour,Nachthafen,Gece Limanı,夜の港
+NEW_GAME,New game,Neues Spiel beginnen,Yeni oyun,はじめから
+CONTINUE,Continue,Spiel fortsetzen,Devam et,つづきから
+SETTINGS,Settings,Einstellungen,Ayarlar,設定
+QUIT,Quit,Beenden,Çıkış,終了
+TAGLINE,The fog comes in at ten.,Der Nebel kommt um zehn.,Sis saat onda iner.,
+SAVE_SLOT,Slot 1,Platz 1,Kayıt 1,スロット1
+MASTER_VOLUME,Volume,Gesamtlautstärke,Ses,音量
+FULLSCREEN,Full screen,Vollbild,Tam ekran,全画面
+SUBTITLES,Subtitles,Untertitel,Altyazılar,字幕
+APPLY,Apply,Übernehmen,Uygula,適用
+BACK,Back,Zurück,Geri,戻る
+CREDITS_TEXT,"Everyone who helped build this harbour, in the order they came through the fog: the night watch, the lamp keepers, the crew of the last ferry and the woman who still sells tea at the pier.","Alle, die an diesem Hafen mitgebaut haben, in der Reihenfolge, in der sie aus dem Nebel kamen: die Nachtwache, die Lampenwärter, die Mannschaft der letzten Fähre und die Frau, die am Pier noch immer Tee verkauft.","Bu limanı kuranlar, sisin içinden geliş sırasıyla: gece bekçileri, fener bakıcıları, son vapurun mürettebatı ve iskelede hâlâ çay satan kadın.",この港をつくった人たち。霧の中から来た順に、夜警、灯台守、最後の渡し船の乗組員、そして今も桟橋でお茶を売る女性。
+PAUSED,Paused,Pause,Duraklatıldı,一時停止
+RESUME,Resume,Weiterspielen,Devam et,再開
+QUIT_WARNING,Progress since the last lighthouse will be lost.,Der gesamte Fortschritt seit dem letzten Leuchtturm geht dabei unwiderruflich verloren.,Son fenerden beri kaydedilmeyen ilerleme kaybolacak.,最後の灯台からの進行は失われます。
+ONLY_EN,Report a bug,,,

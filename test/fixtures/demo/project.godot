@@ -1,0 +1,28 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Night Harbour"
+run/main_scene="res://ui/main_menu.tscn"
+config/features=PackedStringArray("4.2")
+
+[autoload]
+
+Save="*res://save.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://i18n/texts.en.translation", "res://i18n/texts.de.translation", "res://i18n/texts.tr.translation", "res://i18n/texts.ja.translation")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

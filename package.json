@@ -1,0 +1,33 @@
+{
+  "name": "uisheet",
+  "version": "0.1.0",
+  "description": "Every menu x every screen size x every language of your Godot game, on one page, with cut-off text marked.",
+  "keywords": ["godot", "godot4", "gamedev", "ui", "localization", "i18n", "screenshot", "contact-sheet", "pseudolocalization", "ci"],
+  "homepage": "https://github.com/Maliplt/uisheet#readme",
+  "bugs": "https://github.com/Maliplt/uisheet/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maliplt/uisheet.git"
+  },
+  "license": "MIT",
+  "author": "Maliplt",
+  "type": "module",
+  "bin": {
+    "uisheet": "bin/uisheet.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./index.d.ts",
+  "files": ["bin", "src", "index.d.ts"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,127 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Theme" path="res://ui/theme.tres" id="1"]
+[ext_resource type="Texture2D" path="res://ui/sky.tres" id="2"]
+[ext_resource type="FontFile" path="res://fonts/title.fnt" id="3"]
+[ext_resource type="FontFile" path="res://fonts/japanese.ttf" id="4"]
+[ext_resource type="PackedScene" path="res://ui/save_slot.tscn" id="5"]
+[ext_resource type="Script" path="res://ui/main_menu.gd" id="6"]
+
+[sub_resource type="FontVariation" id="title"]
+base_font = ExtResource("3")
+fallbacks = Array[Font]([ExtResource("4")])
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1")
+script = ExtResource("6")
+
+[node name="Sky" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 90.0
+offset_right = 700.0
+offset_bottom = 150.0
+theme_override_fonts/font = SubResource("title")
+theme_override_font_sizes/font_size = 32
+text = "GAME_TITLE"
+
+[node name="Tagline" type="Label" parent="."]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 150.0
+offset_right = 600.0
+offset_bottom = 184.0
+theme_override_colors/font_color = Color(0.75, 0.85, 0.88, 1)
+text = "TAGLINE"
+
+[node name="Menu" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 260.0
+offset_right = 270.0
+offset_bottom = 520.0
+theme_override_constants/separation = 12
+
+[node name="NewGame" type="Button" parent="Menu"]
+layout_mode = 2
+text = "NEW_GAME"
+clip_text = true
+
+[node name="Settings" type="Button" parent="Menu"]
+layout_mode = 2
+text = "SETTINGS"
+
+[node name="Report" type="Button" parent="Menu"]
+layout_mode = 2
+text = "ONLY_EN"
+
+[node name="Quit" type="Button" parent="Menu"]
+layout_mode = 2
+text = "QUIT"
+
+[node name="SaveSlot" parent="." instance=ExtResource("5")]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 260.0
+offset_right = 800.0
+offset_bottom = 380.0
+
+[node name="Version" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -220.0
+offset_top = -44.0
+offset_right = -20.0
+offset_bottom = -12.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 15
+text = "Early build 0.3"
+horizontal_alignment = 2
+
+[node name="HiddenPage" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Far" type="Button" parent="HiddenPage"]
+layout_mode = 0
+offset_left = 1260.0
+offset_right = 1460.0
+offset_bottom = 40.0
+text = "CREDITS_TEXT"
+clip_text = true
+
+[node name="Drawer" type="Panel" parent="."]
+layout_mode = 0
+offset_left = -420.0
+offset_top = 200.0
+offset_right = -20.0
+offset_bottom = 500.0
+
+[node name="DrawerButton" type="Button" parent="Drawer"]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 330.0
+offset_bottom = 74.0
+text = "BACK"

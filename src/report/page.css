@@ -1,0 +1,52 @@
+:root { color-scheme: light dark; --bg: #f6f6f4; --card: #fff; --ink: #1c1d20; --soft: #63666e; --line: #d9d9d4; --bad: #d92d20; --risk: #b26a00; --on: #1c1d20; --onink: #fff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #17181b; --card: #202226; --ink: #ececea; --soft: #a0a4ad; --line: #34373d; --bad: #ff6a5c; --risk: #f0ab3c; --on: #ececea; --onink: #17181b; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 system-ui, "Segoe UI", sans-serif; }
+header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); padding: 12px 24px; }
+h1 { font-size: 18px; margin: 0; }
+#sub { margin: 2px 0 10px; color: var(--soft); }
+#filters { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; }
+button, select { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 3px 9px; cursor: pointer; }
+button[aria-pressed="true"] { background: var(--on); color: var(--onink); border-color: var(--on); }
+button:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid #3b82f6; outline-offset: 2px; }
+main { padding: 8px 24px 60px; }
+section { margin: 22px 0 34px; }
+h2 { font-size: 16px; margin: 0 0 2px; }
+h2 small { font-weight: 400; color: var(--soft); margin-left: 8px; }
+.issues { margin: 8px 0 14px; padding: 0; list-style: none; max-width: 1100px; }
+.issues li { padding: 5px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 140px 1fr auto; gap: 12px; align-items: baseline; }
+.kind { color: var(--bad); font-weight: 600; }
+.risk .kind { color: var(--risk); }
+.why, .node { color: var(--soft); }
+.node { font: 12px ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+.issues button { white-space: nowrap; }
+.scroll { overflow-x: auto; padding-bottom: 6px; }
+table { border-collapse: separate; border-spacing: 8px 8px; margin: 0 -8px; }
+th { font-weight: 500; color: var(--soft); text-align: left; font-size: 12px; white-space: nowrap; }
+tbody th { vertical-align: top; min-width: 52px; position: sticky; left: 0; background: var(--bg); z-index: 1; }
+td { padding: 0; vertical-align: top; }
+.shot { position: relative; display: block; padding: 0; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: #000; }
+.shot.bad { border-color: var(--bad); box-shadow: 0 0 0 1px var(--bad); }
+.shot.risky { border-color: var(--risk); }
+.shot.dim { opacity: .28; }
+.shot img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.box { position: absolute; border: 2px solid #ff2d1f; background: rgb(255 45 31 / .16); border-radius: 2px; pointer-events: none; min-width: 6px; min-height: 6px; }
+.shot .box { border-width: 1.5px; }
+.count { position: absolute; right: 4px; top: 4px; background: #d92d20; color: #fff; font-size: 11px; line-height: 17px; min-width: 17px; padding: 0 4px; border-radius: 9px; text-align: center; }
+.risky .count { background: #b26a00; }
+.fail { color: #fff; padding: 10px; font-size: 12px; white-space: normal; text-align: left; }
+.note { color: var(--soft); margin: 4px 0; }
+.note.warn { color: var(--risk); } .note.error { color: var(--bad); }
+details { margin: 10px 0; } summary { cursor: pointer; }
+dialog { width: 96vw; height: 94vh; max-width: none; max-height: none; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); padding: 0; }
+dialog::backdrop { background: rgb(0 0 0 / .6); }
+.bar { display: flex; gap: 14px; align-items: center; padding: 8px 14px; border-bottom: 1px solid var(--line); height: 46px; }
+.hint { color: var(--soft); flex: 1; font-size: 12px; }
+.stage { display: grid; grid-template-columns: 1fr 300px; height: calc(100% - 46px); }
+#bigshot { position: relative; margin: auto; background: #000; }
+#bigshot img { display: block; width: 100%; height: 100%; }
+#bigshot .box b { position: absolute; left: -2px; top: -20px; background: #d92d20; color: #fff; font-size: 11px; line-height: 18px; padding: 0 5px; }
+#biglist { margin: 0; padding: 12px 12px 12px 34px; overflow: auto; border-left: 1px solid var(--line); }
+#biglist li { margin-bottom: 12px; }
+@media (max-width: 800px) { .stage { grid-template-columns: 1fr; grid-template-rows: 1fr auto; } #biglist { max-height: 30vh; border-left: 0; } .hint { display: none; } .bar strong { flex: 1; } .issues li { grid-template-columns: 1fr; gap: 0; } header { position: static; } }

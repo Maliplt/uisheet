@@ -1,0 +1,1 @@
+`demo` is a made-up game with mistakes planted in it. `fonts/japanese.ttf` holds only the characters the demo uses, cut out of Droid Sans Fallback (Apache License 2.0). `fonts/title.png` was drawn from Liberation Mono Bold (SIL Open Font License 1.1).
