@@ -6,8 +6,6 @@
 npx uisheet --open
 ```
 
-> Not on npm yet. Until then, run it from GitHub: `npx github:Maliplt/uisheet --open`.
-
 ![Three menus in English, German and Turkish. Red boxes mark cut buttons, a missing letter, an untranslated text, a label that runs into a slider and a button off the screen.](assets/sheet.png)
 
 Run it in a Godot 4 project. It finds your menus and your translations by itself, opens every menu in the real engine, takes the pictures and measures the text. Your project is only read.
